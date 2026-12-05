@@ -62,3 +62,14 @@ p { margin: 0; }
 
 /* Avoid single-word last lines (widows) on phones */
 p, li, .lead, .card p, .note, .disclosure p { text-wrap: pretty; }
+
+/* Good Finds preview: photo above title, aligned rows, smaller disclosure */
+.card { padding: 22px 22px 26px; }
+.card-photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; background: var(--pink); margin-bottom: 6px; }
+.card-photo-empty { background: var(--pink); }
+.card h3 { min-height: 3.3em; }
+.card p { font-size: 12.3px; line-height: 1.55; }
+.card .btn.buy { margin-top: auto; width: 100%; text-align: center; }
+.disclosure-foot { font-size: 11px; line-height: 1.5; color: rgba(48,35,38,.72); }
+.paid-link { margin-top: auto; font-family: var(--font-display); font-weight: 700; font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: rgba(48,35,38,.7); }
+.card .btn.buy { margin-top: 6px; }
