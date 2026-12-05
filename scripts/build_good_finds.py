@@ -12,6 +12,13 @@ DISCLOSURE = ('<p>As an Amazon Associate I earn from qualifying purchases.</p>'
               '<p>CERTAIN CONTENT THAT APPEARS ON THIS SITE COMES FROM AMAZON. '
               'THIS CONTENT IS PROVIDED "AS IS" AND IS SUBJECT TO CHANGE OR REMOVAL AT ANY TIME.</p>')
 
+LINKS = {'B0DRJ1K44N': 'https://www.amazon.com/dp/B0DRJ1K44N/ref=cm_sw_r_as_gl_api_gl_i_PW7617231EASPXPG8PZE?linkCode=ml1&tag=nicandmagstud-20&linkId=d69fca771d500c44421b8014e31f0e2c&gaOptInStatus=true', 'B01M9I779L': 'https://www.amazon.com/dp/B01M9I779L/ref=cm_sw_r_as_gl_api_gl_i_9GH1B23D9S4384XKM3MH?linkCode=ml1&tag=nicandmagstud-20&linkId=be84479599c773c9a38cfaa6776dc004&gaOptInStatus=true', 'B08L7LGRC4': 'https://www.amazon.com/dp/B08L7LGRC4/ref=cm_sw_r_as_gl_api_gl_i_XB38XDJA4VDWVKA8NC53?linkCode=ml1&tag=nicandmagstud-20&linkId=a324e7cf56baa7e68cbd3f6c7bf9f525&gaOptInStatus=true'}
+def photo(r):
+    src = (r.get("image_file") or "").strip()
+    if src:
+        return f'<img class="card-photo" src="{html.escape(src)}" alt="{html.escape(r["name"])}" width="800" height="1000" loading="lazy" />'
+    return '<div class="card-photo card-photo-empty" aria-hidden="true"></div>'
+
 rows = []
 with open(ROOT / "data" / "good-finds.csv", newline="", encoding="utf-8") as f:
     for r in csv.DictReader(f):
@@ -20,10 +27,11 @@ with open(ROOT / "data" / "good-finds.csv", newline="", encoding="utf-8") as f:
 
 if rows:
     cards = "\n".join(
-        f'    <li class="card"><h3>{html.escape(r["name"])}</h3>'
+        f'    <li class="card">{photo(r)}<h3>{html.escape(r["name"])}</h3>'
         f'<p>{html.escape(r["one_line"])}</p>'
-        f'<a class="btn btn-primary" style="margin-top:14px" rel="sponsored noopener" '
-        f'href="https://www.amazon.com/dp/{html.escape(r["asin"].strip())}?tag={TAG}">View on Amazon</a></li>'
+        f'<span class="paid-link">Paid link</span>'
+        f'<a class="btn btn-primary buy" rel="sponsored noopener" '
+        f'href="{html.escape(LINKS[r["asin"].strip()])}">View on Amazon</a></li>'
         for r in rows)
     grid = f'<ul class="grid">\n{cards}\n  </ul>'
 else:
@@ -57,13 +65,12 @@ page = f'''<!doctype html>
 <section class="hero"><div class="wrap">
   <p class="eyebrow">Curated discoveries</p>
   <h1>Good Finds</h1>
-  <p class="lead">Things we love and would use ourselves, linked to Amazon.</p>
-  <div class="disclosure" style="margin-top:24px">{DISCLOSURE}</div>
+  <p class="lead">Things we love from Amazon.</p>
 </div></section>
 <section class="section section-pink"><div class="wrap">
   {grid}
 </div></section>
-<section class="section"><div class="wrap disclosure">{DISCLOSURE}</div></section>
+<section class="section"><div class="wrap disclosure disclosure-foot">{DISCLOSURE}</div></section>
 </main>
 <footer class="site-footer">
   <div class="wrap">
