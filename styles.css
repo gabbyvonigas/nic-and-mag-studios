@@ -1,0 +1,64 @@
+/* Nic & Mag Studios shared styles (Nov 2026 brand style sheet) */
+@font-face { font-family: 'Glacial Indifference'; src: url('fonts/GlacialIndifference-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Glacial Indifference'; src: url('fonts/GlacialIndifference-Regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+:root {
+  --porcelain: #FAF9F6; --pink: #FAD9E7; --tomato: #D92D0B; --ink: #302326; --candy: #ED9BC5;
+  --font-display: 'Glacial Indifference', Helvetica, Arial, sans-serif;
+  --font-body: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --max: 1040px; --rule: 1px solid rgba(48,35,38,.12);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: var(--porcelain); color: var(--ink); font-family: var(--font-body); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--tomato); }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 2px solid var(--tomato); outline-offset: 4px; }
+.skip { position: absolute; left: -9999px; top: 8px; background: var(--ink); color: var(--porcelain); padding: 10px 16px; z-index: 100; }
+.skip:focus { left: 8px; }
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; color: var(--tomato); margin: 0; line-height: 1.1; }
+h1 { font-size: clamp(30px, 4.6vw, 50px); letter-spacing: .05em; text-wrap: balance; }
+h2 { font-size: clamp(22px, 3vw, 30px); letter-spacing: .07em; }
+h3 { font-size: 17px; letter-spacing: .08em; color: var(--ink); }
+p { margin: 0; }
+.eyebrow { font-family: var(--font-display); font-weight: 700; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; color: var(--tomato); margin-bottom: 14px; }
+.lead { font-size: 18px; max-width: 34em; margin-top: 18px; }
+/* Header and nav */
+.site-header { padding: 24px 0 18px; border-bottom: var(--rule); }
+.site-header .wrap { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.brand-logo { width: 64px; height: auto; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; }
+.site-nav a { font-family: var(--font-display); font-weight: 700; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--ink); padding: 4px 0; }
+.site-nav a[aria-current="page"] { color: var(--tomato); border-bottom: 2px solid var(--tomato); }
+.site-nav a:hover { color: var(--tomato); }
+/* Sections and cards */
+.hero { padding: 56px 0 40px; }
+.section { padding: 48px 0; }
+.section-pink { background: var(--pink); }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; list-style: none; margin: 0; padding: 0; }
+.card { background: var(--porcelain); border-radius: 16px; padding: 28px 24px; display: flex; flex-direction: column; gap: 8px; }
+.section-pink .card { background: var(--porcelain); }
+.card p { font-size: 15px; }
+.card .meta { margin-top: auto; padding-top: 14px; font-family: var(--font-display); font-weight: 700; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--tomato); }
+.card a.card-link { text-decoration: none; color: inherit; }
+.card a.card-link:hover h3 { color: var(--tomato); }
+.btn { display: inline-block; font-family: var(--font-display); font-weight: 700; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; text-decoration: none; padding: 14px 24px; border-radius: 999px; border: 1.5px solid var(--tomato); }
+.btn-primary { background: var(--tomato); color: var(--porcelain); }
+.btn-primary:hover { background: var(--ink); border-color: var(--ink); color: var(--porcelain); }
+.btn[aria-disabled="true"] { opacity: .45; cursor: not-allowed; border-color: var(--ink); color: var(--ink); background: transparent; }
+/* Disclosure */
+.disclosure { font-size: 13px; line-height: 1.55; border-top: var(--rule); padding-top: 16px; margin-top: 8px; }
+.disclosure p + p { margin-top: 8px; }
+.note { font-size: 14px; border-left: 3px solid var(--tomato); padding: 4px 0 4px 14px; max-width: 40em; }
+/* Footer */
+.site-footer { padding: 32px 0 40px; border-top: var(--rule); font-size: 14px; }
+.site-footer p + p { margin-top: 6px; }
+@media (max-width: 480px) {
+  .hero { padding: 36px 0 28px; }
+  .section { padding: 36px 0; }
+  .btn { width: 100%; text-align: center; font-size: 12px; letter-spacing: .1em; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Avoid single-word last lines (widows) on phones */
+p, li, .lead, .card p, .note, .disclosure p { text-wrap: pretty; }
