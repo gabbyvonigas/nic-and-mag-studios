@@ -4,43 +4,101 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Nic &amp; Mag Studios</title>
-<meta name="description" content="Curated finds from Nic &amp; Mag Studios. As an Amazon Associate we earn from qualifying purchases." />
+<meta name="description" content="Nic &amp; Mag Studios is an online shop run by two sisters who love finding and making little luxuries." />
 <link rel="icon" href="logo-stacked.png" />
-<link rel="stylesheet" href="styles.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+@font-face { font-family: 'Glacial Indifference'; src: url('fonts/GlacialIndifference-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+:root {
+  --porcelain: #FAF9F6; --pink: #FAD9E7; --candy: #ED9BC5; --tomato: #D92D0B; --ink: #302326;
+  --display: 'Glacial Indifference', 'Lora', Georgia, serif;
+  --serif: 'Lora', Georgia, 'Times New Roman', serif;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--porcelain); color: var(--ink); font-family: var(--serif); font-size: 15px; line-height: 1.5; min-height: 100vh; }
+a { color: var(--tomato); }
+.wrap { max-width: 480px; margin: 0 auto; padding: 0 20px; }
+
+header { text-align: center; padding: 18px 0 10px; }
+header img { width: 92px; height: auto; display: block; margin: 0 auto; }
+nav.site-nav { display: flex; justify-content: center; gap: 26px; margin-top: 10px; }
+nav.site-nav a { font-family: var(--display); font-weight: 700; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink); text-decoration: none; padding-bottom: 4px; }
+
+.story { text-align: center; padding: 22px 0 18px; }
+.story h1 { font-family: var(--display); font-weight: 700; font-size: 26px; line-height: 1.08; letter-spacing: .03em; text-transform: uppercase; color: var(--tomato); margin: 0 0 12px; }
+.story p { font-size: 14px; margin: 0 0 8px; }
+
+.divider { height: 16px; background: var(--tomato); }
+.divider-thin { height: 4px; background: var(--candy); }
+
+.paths { background: var(--pink); padding: 20px 0 22px; }
+.paths h2 { font-family: var(--display); font-weight: 700; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; text-align: center; color: var(--tomato); margin: 0 0 12px; }
+.cards { display: flex; flex-direction: column; gap: 10px; }
+.card { background: var(--porcelain); border-radius: 16px; padding: 14px 18px; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.card .tag { font-family: var(--display); font-weight: 700; font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink); opacity: .65; }
+.card h3 { font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; color: var(--tomato); margin: 4px 0 4px; line-height: 1.1; }
+.card p { font-size: 13px; margin: 0 0 10px; }
+.btn { white-space: nowrap; display: inline-block; font-family: var(--display); font-weight: 700; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; padding: 9px 18px; border-radius: 999px; border: 1.5px solid var(--tomato); background: var(--tomato); color: var(--porcelain); }
+.btn-soft { background: transparent; color: var(--tomato); }
+
+footer { text-align: center; padding: 18px 0 16px; }
+footer h4 { font-family: var(--display); font-weight: 700; font-size: 10px; letter-spacing: .2em; text-transform: uppercase; color: var(--tomato); margin: 0 0 3px; }
+footer p { margin: 0 0 10px; font-size: 13px; }
+footer .legal { font-size: 11px; color: rgba(48,35,38,.7); margin: 0; }
+
+@media (min-width: 720px) {
+  .wrap { max-width: 640px; }
+}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="wrap">
-    <img class="brand-logo" src="logo-stacked.png" alt="Nic &amp; Mag Studios" width="984" height="752" />
-    <nav class="site-nav" aria-label="Primary">
-      <a href="good-finds.html" aria-current="page">Good Finds</a>
-      <a href="collections.html">Collections</a>
-    </nav>
-  </div>
+<header>
+  <img src="logo-stacked.png" alt="Nic &amp; Mag Studios" />
+  <nav class="site-nav" aria-label="Primary">
+    <a href="good-finds.html">Good Finds</a>
+    <a href="collections.html">Collections</a>
+  </nav>
 </header>
-<main id="main">
-<section class="hero"><div class="wrap">
-  <p class="eyebrow">Curated discoveries</p>
-  <h1>Good Finds</h1>
-  <p class="lead">Things we love from Amazon.</p>
-</div></section>
-<section class="section section-pink"><div class="wrap">
-  <ul class="grid">
-    <li class="card"><img class="card-photo" src="images/vtopmart.jpg" alt="Vtopmart 24QT Foldable Craft Storage Box with Tray" width="800" height="1000" loading="lazy" /><h3>Vtopmart 24QT Foldable Craft Storage Box with Tray</h3><p>A clear foldable craft box with a shallow removable six-compartment tray for tape, ribbon and supplies.</p><span class="paid-link">Paid link</span><a class="btn btn-primary buy" rel="sponsored noopener" href="https://www.amazon.com/dp/B0DRJ1K44N/ref=cm_sw_r_as_gl_api_gl_i_PW7617231EASPXPG8PZE?linkCode=ml1&amp;tag=nicandmagstud-20&amp;linkId=d69fca771d500c44421b8014e31f0e2c&amp;gaOptInStatus=true">View on Amazon</a></li>
-    <li class="card"><img class="card-photo" src="images/souper.jpg" alt="Souper Cubes Silicone Freezer Trays (Aqua 4-Pack)" width="800" height="1000" loading="lazy" /><h3>Souper Cubes Silicone Freezer Trays (Aqua 4-Pack)</h3><p>Four aqua silicone freezer trays in different sizes, each with a lid, for portioning soup and sauces.</p><span class="paid-link">Paid link</span><a class="btn btn-primary buy" rel="sponsored noopener" href="https://www.amazon.com/dp/B08L7LGRC4/ref=cm_sw_r_as_gl_api_gl_i_XB38XDJA4VDWVKA8NC53?linkCode=ml1&amp;tag=nicandmagstud-20&amp;linkId=a324e7cf56baa7e68cbd3f6c7bf9f525&amp;gaOptInStatus=true">View on Amazon</a></li>
-    <li class="card"><img class="card-photo" src="images/writech.jpg" alt="WRITECH Nebula Retractable Gel Pens, 0.7 mm Black 6-Pack" width="800" height="1000" loading="lazy" /><h3>WRITECH Nebula Retractable Gel Pens, 0.7 mm Black 6-Pack</h3><p>Six retractable 0.7 mm black-ink gel pens in pastel barrels, for the desk and the notebook.</p><span class="paid-link">Paid link</span><a class="btn btn-primary buy" rel="sponsored noopener" href="https://www.amazon.com/dp/B0CLCVQQ26/ref=cm_sw_r_as_gl_api_gl_i_G05X6X2788Y0Z4WFG1B2?linkCode=ml1&amp;tag=nicandmagstud-20&amp;linkId=a31be798a60171a5c563f51e1fb2b788&amp;gaOptInStatus=true">View on Amazon</a></li>
-    <li class="card"><img class="card-photo" src="images/owala.jpg" alt="Owala FreeSip Sway 30 oz (Pink)" width="800" height="1000" loading="lazy" /><h3>Owala FreeSip Sway 30 oz (Pink)</h3><p>A 30 oz stainless steel bottle with a FreeSip straw and a carry handle.</p><span class="paid-link">Paid link</span><a class="btn btn-primary buy" rel="sponsored noopener" href="https://www.amazon.com/dp/B0FK1N1MF6/ref=cm_sw_r_as_gl_api_gl_i_TTYAT32TDAAARWEEK07M?linkCode=ml1&amp;tag=nicandmagstud-20&amp;linkId=c2139aee24eebd1b7bcf459993edb207&amp;gaOptInStatus=true">View on Amazon</a></li>
-    <li class="card"><img class="card-photo" src="images/vtopmart-drawers.jpg" alt="Vtopmart Large Clear Stackable Drawers, 4-Pack" width="800" height="1000" loading="lazy" /><h3>Vtopmart Large Clear Stackable Drawers, 4-Pack</h3><p>Four clear stackable drawers with flat pulls for first-aid, craft and gift-wrap supplies.</p><span class="paid-link">Paid link</span><a class="btn btn-primary buy" rel="sponsored noopener" href="https://www.amazon.com/dp/B0BZCTXKPZ/ref=cm_sw_r_as_gl_api_gl_i_T4XJEQKNKJ6ENABEEVQ3?linkCode=ml1&amp;tag=nicandmagstud-20&amp;linkId=b9b6b0afd78a16c551384a448152556b&amp;gaOptInStatus=true">View on Amazon</a></li>
-  </ul>
-</div></section>
-<section class="section"><div class="wrap disclosure disclosure-foot"><p>As an Amazon Associate I earn from qualifying purchases.</p><p>CERTAIN CONTENT THAT APPEARS ON THIS SITE COMES FROM AMAZON. THIS CONTENT IS PROVIDED "AS IS" AND IS SUBJECT TO CHANGE OR REMOVAL AT ANY TIME.</p></div></section>
+
+<main>
+  <section class="story"><div class="wrap">
+    <h1>Little luxuries,<br />found and made</h1>
+    <p>Nic &amp; Mag Studios is an online shop run by two sisters who love finding and making little luxuries.</p>
+    <p>Everything here is either designed by us or something we genuinely love enough to recommend.</p>
+  </div></section>
+
+  <div class="divider" aria-hidden="true"></div>
+  <div class="divider-thin" aria-hidden="true"></div>
+
+  <section class="paths"><div class="wrap">
+    <h2>Explore</h2>
+    <div class="cards">
+      <article class="card">
+        <span class="tag">Designed by us</span>
+        <h3>Collections</h3>
+        <p>Products designed in-house by Nic &amp; Mag.</p>
+        <a class="btn btn-soft" href="collections.html">Coming soon</a>
+      </article>
+      <article class="card">
+        <span class="tag">Favorite picks</span>
+        <h3>Good Finds</h3>
+        <p>Things we love, from Amazon and beyond.</p>
+        <a class="btn" href="good-finds.html">Shop now</a>
+      </article>
+    </div>
+  </div></section>
 </main>
-<footer class="site-footer">
+
+<footer>
   <div class="wrap">
-    <div class="foot-block"><h3>About</h3><p>Nic &amp; Mag Studios is an online shop run by two sisters who love finding and making little luxuries.</p></div>
-    <div class="foot-block"><h3>Contact</h3><p><a href="mailto:hello@nicandmagstudios.com">hello@nicandmagstudios.com</a></p></div>
-    <p>&copy; 2026 Nic &amp; Mag Studios LLC &middot; Oklahoma</p>
+    <h4>About</h4>
+    <p>Nic &amp; Mag Studios is an online shop run by two sisters who love finding and making little luxuries.</p>
+    <h4>Contact</h4>
+    <p><a href="mailto:hello@nicandmagstudios.com">hello@nicandmagstudios.com</a></p>
+    <p class="legal">&copy; 2026 Nic &amp; Mag Studios LLC &middot; Oklahoma</p>
   </div>
 </footer>
 </body>
