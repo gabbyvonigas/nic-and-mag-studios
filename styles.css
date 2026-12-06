@@ -83,3 +83,9 @@ p, li, .lead, .card p, .note, .disclosure p { text-wrap: pretty; }
 .site-footer .foot-block a { color: var(--tomato, #D92D0B); }
 .site-footer > .wrap > p:last-child { font-size: 13px; color: rgba(48,35,38,.72); margin-top: 8px; }
 
+/* Home intro */
+.home-intro { padding: 96px 0 72px; text-align: center; }
+.home-intro .wrap { max-width: 640px; }
+.home-intro .lead { font-size: 20px; line-height: 1.6; margin: 0 0 22px; }
+.home-intro a { color: var(--tomato, #D92D0B); font-weight: 600; }
+@media (max-width: 480px) { .home-intro { padding: 56px 0 48px; } .home-intro .lead { font-size: 18px; } }
