@@ -28,7 +28,7 @@ p { margin: 0; }
 .site-header .wrap { display: flex; flex-direction: column; align-items: center; gap: 16px; }
 .brand-logo { width: 64px; height: auto; }
 .site-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; }
-.site-nav a { font-family: var(--font-display); font-weight: 700; font-size: 12px; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--ink); padding: 4px 0; }
+.site-nav a { font-family: var(--font-display); font-weight: 700; font-size: 14px; letter-spacing: .2em; text-transform: uppercase; text-decoration: none; color: var(--ink); padding: 4px 0; }
 .site-nav a[aria-current="page"] { color: var(--tomato); border-bottom: 2px solid var(--tomato); }
 .site-nav a:hover { color: var(--tomato); }
 /* Sections and cards */
