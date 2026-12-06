@@ -73,3 +73,7 @@ p, li, .lead, .card p, .note, .disclosure p { text-wrap: pretty; }
 .disclosure-foot { font-size: 11px; line-height: 1.5; color: rgba(48,35,38,.72); }
 .paid-link { margin-top: auto; font-family: var(--font-display); font-weight: 700; font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: rgba(48,35,38,.7); }
 .card .btn.buy { margin-top: 6px; }
+
+/* Footer blocks: About and Contact */
+.site-footer .foot-block { margin-bottom: 18px; }
+.site-footer .foot-block h3 { font-size: 13px; letter-spacing: .16em; margin-bottom: 6px; }
