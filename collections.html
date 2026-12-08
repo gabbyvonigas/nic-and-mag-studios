@@ -4,12 +4,27 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Collections | Nic &amp; Mag Studios</title>
+<meta name="description" content="Playing cards, notepads and journals designed in-house by Nic &amp; Mag Studios, a sister-run studio in Oklahoma." />
 <link rel="icon" href="logo-stacked.png" />
 <link rel="stylesheet" href="styles.css" />
+<style>
+.cat-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; list-style: none; margin: 28px 0 0; padding: 0; }
+.cat-tile { display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: var(--ink); background: var(--pink); border-radius: 16px; padding: 12px 12px 16px; }
+.cat-tile img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; }
+.cat-name { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; letter-spacing: .1em; font-size: 15px; margin-top: 6px; }
+.cat-count { font-size: 13px; color: rgba(48,35,38,.72); }
+.cat-tile:hover .cat-name { color: var(--tomato); }
+.cat-head { margin-bottom: 22px; }
+.cat-head p { margin-top: 8px; max-width: 36em; text-wrap: pretty; }
+.back { margin-top: 22px; font-size: 14px; }
+.etsy-note { font-size: 14px; margin-top: 14px; color: rgba(48,35,38,.75); }
+html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+@media (max-width: 600px) { .cat-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .cat-tile { padding: 8px 8px 12px; } .cat-name { font-size: 12px; letter-spacing: .06em; } .cat-count { font-size: 11px; } }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
+<header class="site-header" id="top">
   <div class="wrap">
     <a href="index.html" aria-label="Nic and Mag Studios home"><img class="brand-logo" src="logo-stacked.png" alt="Nic &amp; Mag Studios" width="984" height="752" /></a>
     <nav class="site-nav" aria-label="Primary">
@@ -21,7 +36,69 @@
 </header>
 <main id="main">
 <section class="hero"><div class="wrap">
-  <h1>Coming Soon</h1>
+  <p class="eyebrow">Designed by us</p>
+  <h1>Collections</h1>
+  <p class="lead">Little luxuries for your shelf, table and walls, made by two sisters.</p>
+  <ul class="cat-tiles">
+    <li><a class="cat-tile" href="#playing-cards"><img src="https://i.etsystatic.com/67210591/r/il/7a8d91/8611498179/il_570xN.8611498179_kva9.jpg" alt="" width="570" height="713" loading="lazy" /><span class="cat-name">Playing Cards</span><span class="cat-count">11 designs</span></a></li>
+    <li><a class="cat-tile" href="#notepads"><img src="https://i.etsystatic.com/67210591/r/il/f13c17/8976653734/il_570xN.8976653734_7mmf.jpg" alt="" width="570" height="713" loading="lazy" /><span class="cat-name">Notepads</span><span class="cat-count">14 designs</span></a></li>
+    <li><a class="cat-tile" href="#journals"><img src="https://i.etsystatic.com/67210591/r/il/859d30/8915685902/il_570xN.8915685902_h127.jpg" alt="" width="570" height="713" loading="lazy" /><span class="cat-name">Journals</span><span class="cat-count">11 designs</span></a></li>
+  </ul>
+  <p class="etsy-note">Every piece is available in our Etsy shop. Shopping right here on our site is coming soon.</p>
+</div></section>
+<section class="section section-pink" id="playing-cards"><div class="wrap">
+  <div class="cat-head"><h2>Playing Cards</h2><p>Ready-made and personalized decks for game night, weddings and gifting.</p></div>
+  <ul class="grid">
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/7a8d91/8611498179/il_570xN.8611498179_kva9.jpg" alt="Deal Me In, Buttercup! playing cards, Ready-made deck, butter yellow stripes" width="570" height="713" loading="lazy" /><h3>Deal Me In, Buttercup!</h3><p>Ready-made deck, butter yellow stripes</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4580676350">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/117fa7/9048071643/il_570xN.9048071643_990a.jpg" alt="Match Point playing cards, Ready-made tennis deck" width="570" height="713" loading="lazy" /><h3>Match Point</h3><p>Ready-made tennis deck</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4580676024">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/7c244d/8611492897/il_570xN.8611492897_9e5d.jpg" alt="I&#x27;m Feelin&#x27; Lucky playing cards, Ready-made deck, green stripes" width="570" height="713" loading="lazy" /><h3>I&#x27;m Feelin&#x27; Lucky</h3><p>Ready-made deck, green stripes</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4580662403">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/176114/8611490607/il_570xN.8611490607_qv0e.jpg" alt="Family Name, Oval &amp; Stripes playing cards, Personalized, choose your color" width="570" height="713" loading="lazy" /><h3>Family Name, Oval &amp; Stripes</h3><p>Personalized, choose your color</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4580662091">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/e52435/8611488965/il_570xN.8611488965_5qe3.jpg" alt="Family Name, Oval &amp; Floral playing cards, Personalized, choose your color" width="570" height="713" loading="lazy" /><h3>Family Name, Oval &amp; Floral</h3><p>Personalized, choose your color</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4580675084">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/d2836a/8563622652/il_570xN.8563622652_kz4t.jpg" alt="Family Name, Scalloped Oval Stripes playing cards, Personalized, choose your color" width="570" height="713" loading="lazy" /><h3>Family Name, Scalloped Oval Stripes</h3><p>Personalized, choose your color</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4580673234">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/de9101/8611473921/il_570xN.8611473921_jm3j.jpg" alt="Family Name, Floral &amp; Rectangle playing cards, Personalized, choose your color" width="570" height="713" loading="lazy" /><h3>Family Name, Floral &amp; Rectangle</h3><p>Personalized, choose your color</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4580672840">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/5a1dcb/8611468097/il_570xN.8611468097_f6bl.jpg" alt="Family Name, Scalloped Rectangle Stripes playing cards, Personalized, choose your color" width="570" height="713" loading="lazy" /><h3>Family Name, Scalloped Rectangle Stripes</h3><p>Personalized, choose your color</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4580671954">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/4a298b/8611469399/il_570xN.8611469399_nueq.jpg" alt="Family Name, Gingham &amp; Checkerboard playing cards, Personalized, choose your color" width="570" height="713" loading="lazy" /><h3>Family Name, Gingham &amp; Checkerboard</h3><p>Personalized, choose your color</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4576764994">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/d8590a/8563616248/il_570xN.8563616248_juho.jpg" alt="Engagement Photo Deck playing cards, Personalized, upload your photo" width="570" height="713" loading="lazy" /><h3>Engagement Photo Deck</h3><p>Personalized, upload your photo</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4580659019">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/ef4272/8611469091/il_570xN.8611469091_6jzo.jpg" alt="Name, Destination or Phrase playing cards, Personalized, perfect for trips" width="570" height="713" loading="lazy" /><h3>Name, Destination or Phrase</h3><p>Personalized, perfect for trips</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4580672158">View on Etsy</a></li>
+  </ul>
+  <p class="back"><a href="#top">Back to all collections</a></p>
+</div></section>
+<section class="section" id="notepads"><div class="wrap">
+  <div class="cat-head"><h2>Notepads</h2><p>Tear-off to-do pads in a 5.5 x 6 desk size and an 8.5 x 11 planner size.</p></div>
+  <ul class="grid">
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/f13c17/8976653734/il_570xN.8976653734_7mmf.jpg" alt="The Alleged Plan notepad, Pink" width="570" height="713" loading="lazy" /><h3>The Alleged Plan</h3><p>Pink</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4630833238">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/2ec650/9024408563/il_570xN.9024408563_mxhy.jpg" alt="The Alleged Plan notepad, Mint" width="570" height="713" loading="lazy" /><h3>The Alleged Plan</h3><p>Mint</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4630812139">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/a49f5c/8976628400/il_570xN.8976628400_cjhu.jpg" alt="The Alleged Plan notepad, Peach" width="570" height="713" loading="lazy" /><h3>The Alleged Plan</h3><p>Peach</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4630817617">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/18a7f0/8976324456/il_570xN.8976324456_qhta.jpg" alt="Loose Threads notepad, Yellow" width="570" height="713" loading="lazy" /><h3>Loose Threads</h3><p>Yellow</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624690983">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/87e054/9024156895/il_570xN.9024156895_55pl.jpg" alt="Loose Threads notepad, Pink" width="570" height="713" loading="lazy" /><h3>Loose Threads</h3><p>Pink</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624702148">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/61f85d/8976377274/il_570xN.8976377274_k54k.jpg" alt="Loose Threads notepad, Lavender" width="570" height="713" loading="lazy" /><h3>Loose Threads</h3><p>Lavender</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624706350">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/84534f/9024233173/il_570xN.9024233173_e8ki.jpg" alt="Loose Threads notepad, Mint" width="570" height="713" loading="lazy" /><h3>Loose Threads</h3><p>Mint</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624718870">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/15c3a1/8976402694/il_570xN.8976402694_2ki5.jpg" alt="Loose Threads notepad, Blue" width="570" height="713" loading="lazy" /><h3>Loose Threads</h3><p>Blue</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624713378">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/0cb43e/9024258961/il_570xN.9024258961_22zr.jpg" alt="Mentally Sorting It Out notepad, Yellow" width="570" height="713" loading="lazy" /><h3>Mentally Sorting It Out</h3><p>Yellow</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624724300">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/1622a2/8976477474/il_570xN.8976477474_sarq.jpg" alt="Mentally Sorting It Out notepad, Pink" width="570" height="713" loading="lazy" /><h3>Mentally Sorting It Out</h3><p>Pink</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624729246">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/4865f2/9024306941/il_570xN.9024306941_ddpu.jpg" alt="Mentally Sorting It Out notepad, Lavender" width="570" height="713" loading="lazy" /><h3>Mentally Sorting It Out</h3><p>Lavender</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624733056">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/6ce901/9024333157/il_570xN.9024333157_bqlq.jpg" alt="Very Important Nonsense notepad, Pink" width="570" height="713" loading="lazy" /><h3>Very Important Nonsense</h3><p>Pink</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4630801134">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/fda64b/8976553486/il_570xN.8976553486_bgm9.jpg" alt="A Lot to Do, Apparently notepad, Lime" width="570" height="713" loading="lazy" /><h3>A Lot to Do, Apparently</h3><p>Lime</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4630796555">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/c1cd02/9024382745/il_570xN.9024382745_c0y9.jpg" alt="Organized, In Theory notepad, Blue" width="570" height="713" loading="lazy" /><h3>Organized, In Theory</h3><p>Blue</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4630803847">View on Etsy</a></li>
+  </ul>
+  <p class="back"><a href="#top">Back to all collections</a></p>
+</div></section>
+<section class="section section-pink" id="journals"><div class="wrap">
+  <div class="cat-head"><h2>Journals</h2><p>Hardcover lined journals for everything on your mind.</p></div>
+  <ul class="grid">
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/859d30/8915685902/il_570xN.8915685902_h127.jpg" alt="A Little Better Every Day journal, Lilac &amp; Plum" width="570" height="713" loading="lazy" /><h3>A Little Better Every Day</h3><p>Lilac &amp; Plum</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624226700">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/ef3c3e/8915689732/il_570xN.8915689732_tdai.jpg" alt="Plans, Allegedly journal, Rose &amp; Brick" width="570" height="713" loading="lazy" /><h3>Plans, Allegedly</h3><p>Rose &amp; Brick</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624220593">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/22de6c/8963469021/il_570xN.8963469021_olxh.jpg" alt="Plans, Allegedly journal, Pink &amp; Fuchsia" width="570" height="713" loading="lazy" /><h3>Plans, Allegedly</h3><p>Pink &amp; Fuchsia</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624227284">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/e9bbbe/8915690492/il_570xN.8915690492_k025.jpg" alt="Unfinished Business journal, Mint &amp; Evergreen" width="570" height="713" loading="lazy" /><h3>Unfinished Business</h3><p>Mint &amp; Evergreen</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624220697">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/e4e45c/8963469811/il_570xN.8963469811_mz4w.jpg" alt="Currently Processing journal, Lavender &amp; Plum" width="570" height="713" loading="lazy" /><h3>Currently Processing</h3><p>Lavender &amp; Plum</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624220779">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/daafe2/8915691408/il_570xN.8915691408_je4z.jpg" alt="Mentally Elsewhere journal, Blush &amp; Raspberry" width="570" height="713" loading="lazy" /><h3>Mentally Elsewhere</h3><p>Blush &amp; Raspberry</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624220839">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/090dba/8963470757/il_570xN.8963470757_hwlq.jpg" alt="Organized, In Theory journal, Sky &amp; Cobalt" width="570" height="713" loading="lazy" /><h3>Organized, In Theory</h3><p>Sky &amp; Cobalt</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624220939">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/deaf12/8963471239/il_570xN.8963471239_s030.jpg" alt="Very Important Nonsense journal, Magenta &amp; Pink" width="570" height="713" loading="lazy" /><h3>Very Important Nonsense</h3><p>Magenta &amp; Pink</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624227592">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/3b4674/8915692974/il_570xN.8915692974_m2pj.jpg" alt="A Lot Going On journal, Chartreuse &amp; Forest" width="570" height="713" loading="lazy" /><h3>A Lot Going On</h3><p>Chartreuse &amp; Forest</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624227646">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/82a28b/8963472409/il_570xN.8963472409_rpy0.jpg" alt="Doing My Best-ish journal, Lime &amp; Forest" width="570" height="713" loading="lazy" /><h3>Doing My Best-ish</h3><p>Lime &amp; Forest</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624221151">View on Etsy</a></li>
+    <li class="card"><img class="card-photo" src="https://i.etsystatic.com/67210591/r/il/828aad/8915693768/il_570xN.8915693768_4c5t.jpg" alt="Doing My Best-ish journal, Lavender &amp; Plum" width="570" height="713" loading="lazy" /><h3>Doing My Best-ish</h3><p>Lavender &amp; Plum</p><a class="btn btn-primary buy" rel="noopener" target="_blank" href="https://www.etsy.com/listing/4624227786">View on Etsy</a></li>
+  </ul>
+  <p class="back"><a href="#top">Back to all collections</a></p>
 </div></section>
 </main>
 <footer class="site-footer">
