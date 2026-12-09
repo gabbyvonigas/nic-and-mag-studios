@@ -41,6 +41,7 @@ nav.site-nav a { font-family: var(--display); font-weight: 700; font-size: 13px;
 .card .tag { font-family: var(--display); font-weight: 700; font-size: 9px; letter-spacing: .16em; text-transform: uppercase; color: var(--ink); opacity: .65; }
 .card h3 { font-family: var(--display); font-weight: 700; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; color: var(--tomato); margin: 4px 0 4px; line-height: 1.1; }
 .card p { font-size: 13px; margin: 0 0 10px; }
+.card .card-cover { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; margin: 4px 0 12px; display: block; }
 .btn { white-space: nowrap; display: inline-block; font-family: var(--display); font-weight: 700; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; text-decoration: none; padding: 9px 18px; border-radius: 999px; border: 1.5px solid var(--tomato); background: var(--tomato); color: var(--porcelain); }
 .btn-soft { background: transparent; color: var(--tomato); }
 
@@ -78,12 +79,14 @@ footer .legal { font-size: 11px; color: rgba(48,35,38,.7); margin: 0; }
     <h2>Explore</h2>
     <div class="cards">
       <article class="card">
+        <img class="card-cover" src="images/home-collections.jpg" alt="Deal Me In, Buttercup! playing cards on a sunny table" width="900" height="1117" loading="lazy" />
         <span class="tag">Designed by us</span>
         <h3>Collections</h3>
         <p>Products designed in-house by Nic &amp; Mag.</p>
         <a class="btn" href="collections.html">Shop now</a>
       </article>
       <article class="card">
+        <img class="card-cover" src="images/home-good-finds.jpg" alt="Aqua mini waffle maker with waffles and berries" width="768" height="1376" loading="lazy" />
         <span class="tag">Favorite picks</span>
         <h3>Good Finds</h3>
         <p>Things we love, from Amazon and beyond.</p>
